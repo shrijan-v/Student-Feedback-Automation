@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Feedback Portal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="page-container">
+
+        <section class="feedback-card">
+
+            <header class="header">
+                <div class="logo">SF</div>
+
+                <p class="institution">STUDENT SUPPORT PORTAL</p>
+
+                <h1>Student Feedback Form</h1>
+
+                <p class="subtitle">
+                    Your feedback matters. Help us improve the student experience
+                    by sharing your thoughts with us.
+                </p>
+            </header>
+
+            <div class="divider"></div>
+
+            <form id="feedbackForm">
+
+                <div class="section-heading">
+                    <span>01</span>
+                    <h2>Student Information</h2>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentName">Full Name *</label>
+                    <input
+                        type="text"
+                        id="studentName"
+                        name="student_name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@gmail.com"
+                        required
+                    >
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="department">Department *</label>
+                        <select id="department" name="department" required>
+                            <option value="">Select department</option>
+                            <option>Artificial Intelligence and Data Science</option>
+                            <option>Computer Science and Engineering</option>
+                            <option>Information Technology</option>
+                            <option>Electronics and Communication Engineering</option>
+                            <option>Mechanical Engineering</option>
+                            <option>Electrical and Electronics Engineering</option>
+                            <option>Civil Engineering</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="course">Course *</label>
+                        <select id="course" name="course" required>
+                            <option value="">Select course</option>
+                            <option>B.E.</option>
+                            <option>B.Tech</option>
+                            <option>B.Sc.</option>
+                            <option>BCA</option>
+                            <option>M.E.</option>
+                            <option>MCA</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="year">Academic Year *</label>
+                    <select id="year" name="academic_year" required>
+                        <option value="">Select academic year</option>
+                        <option>1st Year</option>
+                        <option>2nd Year</option>
+                        <option>3rd Year</option>
+                        <option>4th Year</option>
+                    </select>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="section-heading">
+                    <span>02</span>
+                    <h2>Your Feedback</h2>
+                </div>
+
+                <div class="form-group">
+                    <label for="rating">Overall Experience *</label>
+
+                    <select id="rating" name="rating" required>
+                        <option value="">Select your experience</option>
+                        <option>Excellent</option>
+                        <option>Good</option>
+                        <option>Average</option>
+                        <option>Poor</option>
+                        <option>Very Poor</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="feedback">Your Feedback *</label>
+
+                    <textarea
+                        id="feedback"
+                        name="feedback"
+                        rows="5"
+                        maxlength="2000"
+                        placeholder="Share your experience, suggestions or concerns..."
+                        required
+                    ></textarea>
+
+                    <small class="hint">
+                        Maximum 2000 characters.
+                    </small>
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    Submit Feedback
+                    <span>→</span>
+                </button>
+
+                <div id="statusMessage" role="status" aria-live="polite"></div>
+
+            </form>
+
+            <footer>
+                <p>Student Feedback Management System</p>
+                <p>Powered by Zapier Automation</p>
+            </footer>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

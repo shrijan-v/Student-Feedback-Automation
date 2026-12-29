@@ -1,0 +1,259 @@
+
+/* =================================
+   STUDENT FEEDBACK PORTAL
+   Main Stylesheet
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+/* Page Layout */
+
+.page-container {
+    width: 100%;
+    padding: 45px 18px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Main Card */
+
+.feedback-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 680px;
+    padding: 42px;
+    border-radius: 18px;
+    box-shadow: 0 12px 45px rgba(15, 23, 42, 0.08);
+}
+
+/* Header */
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: #4338ca;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.institution {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #6366f1;
+    margin-bottom: 13px;
+}
+
+.header h1 {
+    font-size: 28px;
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Divider */
+
+.divider {
+    height: 1px;
+    background: #e2e8f0;
+    margin: 27px 0;
+}
+
+/* Section Titles */
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.section-heading span {
+    background: #eef2ff;
+    color: #4338ca;
+    padding: 8px 10px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: 17px;
+    color: #1e293b;
+}
+
+/* Form Groups */
+
+.form-group {
+    margin-bottom: 21px;
+}
+
+label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: 600;
+    font-size: 13px;
+    color: #334155;
+}
+
+/* Input Fields */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #1e293b;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* Two Column Fields */
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+/* Hint */
+
+.hint {
+    display: block;
+    margin-top: 7px;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+/* Submit Button */
+
+button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 9px;
+    background: #4338ca;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #312e81;
+}
+
+button:disabled {
+    background: #818cf8;
+    cursor: not-allowed;
+}
+
+button span {
+    font-size: 20px;
+}
+
+/* Status Message */
+
+#statusMessage {
+    margin-top: 17px;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+#statusMessage.success {
+    color: #15803d;
+}
+
+#statusMessage.error {
+    color: #dc2626;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+    color: #94a3b8;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .page-container {
+        padding: 15px 10px;
+    }
+
+    .feedback-card {
+        padding: 25px 19px;
+    }
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+}
